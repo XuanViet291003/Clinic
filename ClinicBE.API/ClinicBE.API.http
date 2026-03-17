@@ -1,0 +1,6 @@
+@ClinicBE.API_HostAddress = http://localhost:5230
+
+GET {{ClinicBE.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
